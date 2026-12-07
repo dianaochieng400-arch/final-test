@@ -1,0 +1,44 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Welcome - AI AppAdvice</title>
+<meta name="description" content="Record, edit and share short videos with AI AppAdvice.">
+<meta name="theme-color" content="#0e2230">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<style>
+:root{--bg:#0e2230;--panel:#16344a;--ink:#e8f1f2;--mute:#8fb0bd;--rec:#ffb020}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,sans-serif;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+.hero{min-height:88vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px 0}
+.hero img{width:104px;height:104px;border-radius:24px;box-shadow:0 8px 30px #0008}
+h1{font-size:clamp(34px,7vw,64px);line-height:1.1;margin:22px 0 12px}
+.hero p{max-width:620px;color:var(--mute);margin:0 0 26px;font-size:clamp(17px,2.4vw,20px)}
+.go{display:inline-block;background:var(--rec);color:#201400;text-decoration:none;font-weight:700;padding:16px 34px;border-radius:14px;font-size:18px}
+.go:hover{filter:brightness(1.08)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;padding:10px 0 50px}
+.card{background:var(--panel);border-radius:16px;padding:18px}
+.card h2{font-size:19px;margin:0 0 6px}.card p{margin:0;color:var(--mute);font-size:16px}
+footer{border-top:1px solid var(--panel);padding:22px 0 34px;text-align:center;color:var(--mute);font-size:15px}
+footer a{color:var(--rec);text-decoration:none;margin:0 8px}
+@media(prefers-reduced-motion:no-preference){.hero img{animation:rise .8s ease both}h1,.hero p,.go{animation:rise .8s .12s ease both}}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+</style></head><body>
+<main class="wrap">
+ <section class="hero">
+  <img src="icons/icon-192.png" alt="AI AppAdvice">
+  <h1 id="w">Welcome</h1>
+  <p>Record, edit and share short videos. Try the studios for voice, avatars, images and captions, and post links to videos you love.</p>
+  <a class="go" href="app.html">Enter the app</a>
+ </section>
+ <section class="grid" aria-label="What you can do">
+  <div class="card"><h2>Record and edit</h2><p>Use your camera, add filters, text and music, and turn pictures into videos.</p></div>
+  <div class="card"><h2>Studios</h2><p>Change your voice, make talking avatars and edit your photos.</p></div>
+  <div class="card"><h2>Share links</h2><p>Post links to your videos and watch what others share in the feed.</p></div>
+  <div class="card"><h2>Grow your reach</h2><p>Get hashtag ideas, caption help and ways to advertise your content.</p></div>
+ </section>
+</main>
+<footer><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></footer>
+<script>
+const W={en:'Welcome',fr:'Bienvenue',es:'Bienvenido',pt:'Bem-vindo',sw:'Karibu',ar:'مرحبًا'},l=(navigator.language||'en').slice(0,2);
+if(W[l]){document.getElementById('w').textContent=W[l];document.documentElement.lang=l;if(l==='ar')document.documentElement.dir='rtl'}
+</script></body></html>
